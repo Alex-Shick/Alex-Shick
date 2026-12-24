@@ -4,18 +4,18 @@
 
 I build companies and scale the technology and GTM automation that power them.
 
-I founded [Vierra](https://vierradev.com) in 2019 and built it from nothing into a B2B lead generation company with $500k in recurring revenue. It books qualified meetings for its clients and ties its price to results.
+I founded <a href="https://vierradev.com" target="_blank" rel="noopener noreferrer">Vierra</a> in 2019 and built it from nothing into a B2B lead generation company with $500k in recurring revenue. It books qualified meetings for its clients and ties its price to results.
 
-As CMO & CTO of [Iron & Water Co.](https://ironandwaterco.com), I built the technology and marketing behind the opening of its New York showroom, from an online store made for more than two million products to a $20M sales pipeline.
+As CMO & CTO of <a href="https://ironandwaterco.com" target="_blank" rel="noopener noreferrer">Iron &amp; Water Co.</a>, I built the technology and marketing behind the opening of its New York showroom, from an online store made for more than two million products to a $20M sales pipeline.
 
 I work across engineering, marketing, sales, design and operations, so the product and the business around it are built together. I studied Computer Science at UMass Amherst's Commonwealth Honors College and co-authored published research on artificial intelligence in business.
 
-<p align="center"><a href="https://alexshick.com"><b>alexshick.com</b></a></p>
+<p align="center"><a href="https://alexshick.com" target="_blank" rel="noopener noreferrer"><b>alexshick.com</b></a></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/alexshick" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-LinkedIn-232321?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyNSAweiIvPjwvc3ZnPg==&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/alexander.shick/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Instagram-232321?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:business@alexshick.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Email-232321?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://alexshick.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Website-232321?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
 <h2 align="center">Technologies</h2>

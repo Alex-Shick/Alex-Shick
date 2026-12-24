@@ -18,9 +18,9 @@ I work across engineering, marketing, sales, design and operations, so the produ
   <a href="mailto:business@alexshick.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Email-232321?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<h2 align="center">Technologies</h2>
+## Technologies
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/-Git-232321?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/-HTML-232321?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/-CSS-232321?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
@@ -54,9 +54,9 @@ I work across engineering, marketing, sales, design and operations, so the produ
   <img src="https://img.shields.io/badge/-Manus_API-232321?style=for-the-badge&logoColor=white" alt="Manus API">
 </p>
 
-<h2 align="center">Tools</h2>
+## Tools
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/-GitHub-232321?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   <img src="https://img.shields.io/badge/-GitHub_Actions-232321?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/-VSCode-232321?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VSCode">
@@ -77,9 +77,9 @@ I work across engineering, marketing, sales, design and operations, so the produ
   <img src="https://img.shields.io/badge/-Cloudflare-232321?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
 </p>
 
-<h2 align="center">Design</h2>
+## Design
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/-Figma-232321?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
   <img src="https://img.shields.io/badge/-Photoshop-232321?style=for-the-badge&logoColor=white" alt="Photoshop">
   <img src="https://img.shields.io/badge/-Illustrator-232321?style=for-the-badge&logoColor=white" alt="Illustrator">
@@ -87,9 +87,9 @@ I work across engineering, marketing, sales, design and operations, so the produ
   <img src="https://img.shields.io/badge/-Adobe_XD-232321?style=for-the-badge&logoColor=white" alt="Adobe XD">
 </p>
 
-<h2 align="center">Go-To-Market</h2>
+## Go-To-Market
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/-Clay-232321?style=for-the-badge&logoColor=white" alt="Clay">
   <img src="https://img.shields.io/badge/-HubSpot-232321?style=for-the-badge&logo=hubspot&logoColor=white" alt="HubSpot">
   <img src="https://img.shields.io/badge/-Salesforce-232321?style=for-the-badge&logoColor=white" alt="Salesforce">
@@ -104,9 +104,9 @@ I work across engineering, marketing, sales, design and operations, so the produ
   <img src="https://img.shields.io/badge/-Search_Console-232321?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Search Console">
 </p>
 
-<h2 align="center">Operations</h2>
+## Operations
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/-Notion-232321?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
   <img src="https://img.shields.io/badge/-Slack-232321?style=for-the-badge&logoColor=white" alt="Slack">
   <img src="https://img.shields.io/badge/-QuickBooks-232321?style=for-the-badge&logo=quickbooks&logoColor=white" alt="QuickBooks">

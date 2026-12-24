@@ -1,4 +1,4 @@
-![GitHub Banner Goes Here.](/banner.png?raw=true)
+![Alex Shick, Full-Stack Software And AI Engineer](/banner.png?raw=true)
 <h1 align="center">❗ Are You Ready To Elevate Your Business? ❗</h1>
 <p>I supercharge projects.</p>
 <p>With over 9 years of applicable corporate entrepreneurial endeavors, I am driven to make your project and team outcompete any competition and produce results.</p>
